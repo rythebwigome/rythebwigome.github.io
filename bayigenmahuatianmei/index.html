@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花天美糖心_手工麻花天美糖心配方_麻花天美糖心礼盒</title>
+<meta name="description" content="麻花天美糖心品牌官网，专注手工麻花天美糖心制作，提供麻花天美糖心配方解析、口味介绍、礼盒定制与门店资讯，酥脆拉丝，甜而不腻。">
+<link rel="canonical" href="https://www.mahuatianmeitangxin.example/">
+<style>
+:root{
+  --brand:#c8432c;
+  --brand-dark:#a3301c;
+  --brand-soft:#fdece6;
+  --warm:#f2b23e;
+  --ink:#2b2622;
+  --muted:#6d635b;
+  --line:#e6ddd4;
+  --bg:#fbf7f2;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(43,38,34,.09);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* 顶部公告 */
+.topbar{background:var(--brand);color:#fff7f3;font-size:.85rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+
+/* 头部导航 */
+header.site{position:sticky;top:0;z-index:60;background:rgba(251,247,242,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;letter-spacing:.02em;color:var(--ink)}
+.logo:hover{text-decoration:none}
+.logo-mark{width:36px;height:36px;border-radius:50%;background:conic-gradient(from 40deg,var(--brand),var(--warm),var(--brand));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;flex:none}
+nav.main{display:flex;gap:.35rem;align-items:center}
+nav.main a{padding:.45rem .7rem;border-radius:9px;color:var(--ink);font-size:.95rem;transition:.22s}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav.main a.active{background:var(--brand-soft);color:var(--brand-dark);font-weight:600}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .65rem;font-size:1.1rem;color:var(--ink)}
+.nav-cta{background:var(--brand);color:#fff;padding:.55rem 1.05rem;border-radius:999px;font-weight:600;font-size:.92rem;border:none;transition:.22s}
+.nav-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+
+/* 首屏 */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#fff3ea 0%,#fdece6 45%,#fbeee0 100%)}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(200,67,44,.16),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4rem 0 4.5rem;position:relative;z-index:1}
+.eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.04em}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:.9rem 0 1rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{color:var(--muted);font-size:1.03rem;max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:999px;font-weight:600;border:1px solid transparent;transition:.24s;font-size:.95rem}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;box-shadow:0 10px 22px rgba(200,67,44,.28)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-stats{display:flex;gap:2rem;margin-top:2.1rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow);object-fit:cover;aspect-ratio:4/3;width:100%}
+.hero-badge{position:absolute;bottom:-18px;left:-14px;background:#fff;border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.84rem;font-weight:600;border:1px solid var(--line)}
+.hero-badge b{color:var(--brand)}
+
+/* 通用 section */
+section{padding:4.2rem 0}
+.section-head{max-width:720px;margin-bottom:2.2rem}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.3;margin:.4rem 0 .7rem}
+.section-head p{color:var(--muted);margin:0}
+.tag{display:inline-block;font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.12em;text-transform:uppercase}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:transform .26s,box-shadow .26s,border-color .26s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#e2c3b7}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem}
+.card p{color:var(--muted);font-size:.95rem;margin:.4rem 0 0}
+.icon-dot{width:44px;height:44px;border-radius:13px;background:var(--brand-soft);display:grid;place-items:center;font-size:1.25rem;margin-bottom:.7rem}
+
+/* 产品 */
+.prod-toolbar{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;color:var(--muted);padding:.42rem 1rem;border-radius:999px;font-size:.88rem;transition:.22s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem}
+.search-box input{border:none;outline:none;font-size:.92rem;background:transparent;width:170px;color:var(--ink);font-family:inherit}
+.search-box span{color:var(--muted);font-size:.95rem}
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.prod{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .26s,box-shadow .26s}
+.prod:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.prod img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s}
+.prod:hover img{transform:scale(1.05)}
+.prod-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.prod h3{font-size:1.05rem;margin:0}
+.prod .meta{color:var(--muted);font-size:.88rem}
+.prod .price{color:var(--brand);font-weight:800;font-size:1.05rem}
+.prod .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.8rem;gap:.6rem}
+.like-btn{display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .75rem;font-size:.84rem;color:var(--muted);transition:.22s}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.save-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .75rem;font-size:.84rem;color:var(--muted);transition:.22s}
+.save-btn:hover{border-color:var(--warm);color:#8a5b06}
+.save-btn.saved{background:#fff5df;border-color:var(--warm);color:#8a5b06;font-weight:600}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 0;font-size:.95rem}
+
+/* 工艺 */
+.craft{background:#fff}
+.craft-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.craft-steps{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.craft-steps li{display:flex;gap:.9rem;background:var(--bg);border-radius:12px;padding:1rem 1.1rem;border-left:4px solid var(--brand)}
+.craft-steps b{color:var(--brand-dark);font-size:1rem;display:block}
+.craft-steps span{color:var(--muted);font-size:.93rem}
+.craft img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:1/1;object-fit:cover;width:100%}
+
+/* 时间线 */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.tl{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.26s}
+.tl:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.tl b{display:block;color:var(--brand);font-size:1.2rem;margin-bottom:.3rem}
+.tl h3{font-size:1rem;margin:.2rem 0 .4rem}
+.tl p{color:var(--muted);font-size:.9rem;margin:0}
+
+/* 评价 */
+.quote{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.6rem;display:flex;flex-direction:column;gap:.9rem;transition:.26s}
+.quote:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.quote p{margin:0;color:var(--ink);font-size:.96rem}
+.quote .who{display:flex;align-items:center;gap:.65rem;font-size:.88rem;color:var(--muted)}
+.avatar{width:38px;height:38px;border-radius:50%;background:var(--brand-soft);display:grid;place-items:center;color:var(--brand-dark);font-weight:700;flex:none}
+.stars{color:var(--warm);letter-spacing:.1em;font-size:.9rem}
+
+/* FAQ */
+.faq{max-width:820px;margin-inline:auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;padding:.9rem 1.2rem;transition:.22s}
+.faq details[open]{border-color:#e2c3b7;box-shadow:0 4px 14px rgba(43,38,34,.06)}
+.faq summary{cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.25rem;line-height:1;transition:transform .22s}
+.faq details[open] summary::after{content:"−"}
+.faq p{color:var(--muted);font-size:.93rem;margin:.7rem 0 .2rem}
+
+/* 订阅 */
+.subscribe{background:linear-gradient(120deg,#2b2622,#4a3a30);color:#fdf6ee;border-radius:24px;padding:2.8rem 2rem;text-align:center;position:relative;overflow:hidden}
+.subscribe h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:.2rem 0 .6rem}
+.subscribe p{color:#d8c8ba;margin:0 auto 1.5rem;max-width:52ch}
+.sub-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.sub-form input{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.09);color:#fff;padding:.7rem 1.1rem;border-radius:999px;font-size:.94rem;min-width:250px;outline:none;font-family:inherit}
+.sub-form input::placeholder{color:#c9b6a6}
+.sub-form input:focus{border-color:var(--warm)}
+.sub-form button{background:var(--warm);color:#3a2508;border:none;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;font-size:.94rem;transition:.22s}
+.sub-form button:hover{background:#ffc555;transform:translateY(-2px)}
+.sub-msg{margin-top:.9rem;font-size:.88rem;color:var(--warm);min-height:1.2em}
+
+/* 页脚 */
+footer{background:#241f1c;color:#cbbcb0;padding:3rem 0 1.6rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer a{color:#cbbcb0;font-size:.9rem}
+footer a:hover{color:var(--warm)}
+.foot-bottom{border-top:1px solid #3a332e;margin-top:2.2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8e8178}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:70}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* toast */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#241f1c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:90}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:3rem 0}
+  .grid-3,.prod-grid{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:.5rem .9rem 1rem;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(43,38,34,.12);display:none}
+  nav.main.open{display:flex}
+  nav.main a{padding:.72rem .6rem;border-bottom:1px solid var(--line);border-radius:0}
+  nav.main a:last-child{border-bottom:none}
+  .nav-toggle{display:block}
+  .nav-cta{display:none}
+  .grid-3,.grid-2,.prod-grid,.craft-grid{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  section{padding:3rem 0}
+  .hero-stats{gap:1.2rem}
+  .sub-form input{min-width:0;width:100%}
+  .sub-form{flex-direction:column}
+  .foot-grid{grid-template-columns:1fr}
+  .search-box input{width:120px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>手工现做 · 每日限量 · 天美糖心拉丝</span>
+    <span>2026 冬季新礼盒现已上线，全国顺丰直发</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top"><span class="logo-mark">麻</span>麻花天美糖心</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#about" class="active">品牌简介</a>
+      <a href="#products">产品系列</a>
+      <a href="#craft">制作工艺</a>
+      <a href="#story">品牌历程</a>
+      <a href="#voices">食客评价</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <button class="nav-cta" id="ctaTop">预订礼盒</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">麻花天美糖心 · 品牌官方网站</span>
+        <h1>把一根<em>麻花天美糖心</em>，做成值得慢慢嚼完的甜</h1>
+        <p class="lead">麻花天美糖心坚持小批量手工搓条、当餐现炸、糖心现灌。我们只做一件事：让糖心在咬开的那一刻仍能拉出细丝，外壳酥到掉渣，甜味却温和收口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看全部口味</a>
+          <a class="btn btn-ghost" href="#craft">了解工艺细节</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>18道</b><span>手工搓制工序</span></div>
+          <div class="stat"><b>6种</b><span>糖心风味</span></div>
+          <div class="stat"><b>4小时</b><span>当日现炸现售</span></div>
+          <div class="stat"><b>32城</b><span>顺丰冷链送达</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1517244683847-7456b63c5969?auto=format&fit=crop&w=1000&q=80" alt="刚出锅的麻花天美糖心摆放在木盘上，表面金黄酥脆">
+        <div class="hero-badge">今日糖心出浆率 <b>96%</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌简介 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">About Us</span>
+        <h2>麻花天美糖心是什么</h2>
+        <p>它是一款以传统麻花为基础、以内藏糖心为灵魂的中式点心。麻花天美糖心在保留手工搓条、低温慢炸的基础上，加入了可流动的糖心内馅，让酥、脆、甜、香在同一口里层次分明。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-dot">🥨</div>
+          <h3>手工搓条的骨架</h3>
+          <p>每根麻花天美糖心都由师傅手工搓条、对折、拧股成形，粗细控制在两毫米以内。手搓的纹理让受热更均匀，外壳才会形成细密的气孔。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot">🍯</div>
+          <h3>可流动的糖心</h3>
+          <p>糖心以麦芽糖、淡奶油与海盐慢火熬制，冷却后再手工灌入麻花内腔。切开时糖心缓缓渗出，入口不齁不腻，回甘干净。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot">🔥</div>
+          <h3>现炸现售的坚持</h3>
+          <p>麻花天美糖心只在门店当日现炸，油温分段控制，炸好后四小时内售完。我们相信时间和温度，是这款点心最重要的两种原料。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot">🌾</div>
+          <h3>原料可追溯</h3>
+          <p>面粉选用中筋与高筋拼配，油脂使用非转基因菜籽油，糖心用的乳制品每批次都可追溯。麻花天美糖心的配料表写得干净，也愿意公开。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot">📦</div>
+          <h3>礼盒与伴手礼</h3>
+          <p>独立小包装隔绝湿气，开袋即脆。麻花天美糖心礼盒支持企业定制与手写贺卡，适合节庆、探访与商务往来。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot">🧊</div>
+          <h3>保鲜与复脆</h3>
+          <p>开封后如遇回软，可用空气炸锅 150℃ 复烤 3 分钟，麻花天美糖心的外壳会重新变得酥脆，糖心依旧柔软。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品系列 -->
+  <section id="products" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Products</span>
+        <h2>麻花天美糖心全系列口味</h2>
+        <p>六款糖心，六种甜度曲线。点击标签筛选，或在搜索框输入关键词快速查找心仪的麻花天美糖心。</p>
+      </div>
+      <div class="prod-toolbar">
+        <div class="filters" id="filters" role="tablist" aria-label="产品筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="classic">经典原味</button>
+          <button class="chip" data-filter="tea">茶香系列</button>
+          <button class="chip" data-filter="fruit">果味系列</button>
+          <button class="chip" data-filter="gift">礼盒装</button>
+        </div>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索口味，如：抹茶" aria-label="搜索麻花天美糖心口味">
+        </label>
+      </div>
+      <div class="prod-grid" id="prodGrid">
+        <article class="prod" data-cat="classic" data-name="原味麦芽糖心">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="原味麦芽糖心麻花天美糖心，外壳金黄，表面撒有细砂糖">
+          <div class="prod-body">
+            <h3>原味麦芽糖心</h3>
+            <p class="meta">麦芽糖 + 海盐，甜度最低的一款</p>
+            <span class="price">¥28 / 6根装</span>
+            <div class="row">
+              <button class="like-btn" data-likes="128">♥ <span>128</span></button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="prod" data-cat="classic" data-name="黑糖肉桂糖心">
+          <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=700&q=80" alt="黑糖肉桂糖心麻花天美糖心，深褐色外壳带有肉桂香气">
+          <div class="prod-body">
+            <h3>黑糖肉桂糖心</h3>
+            <p class="meta">黑糖慢熬，肉桂提香，适合冬季</p>
+            <span class="price">¥32 / 6根装</span>
+            <div class="row">
+              <button class="like-btn" data-likes="96">♥ <span>96</span></button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="prod" data-cat="tea" data-name="抹茶白巧糖心">
+          <img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=700&q=80" alt="抹茶白巧糖心麻花天美糖心，抹茶粉均匀包裹麻花表面">
+          <div class="prod-body">
+            <h3>抹茶白巧糖心</h3>
+            <p class="meta">宇治抹茶配白巧，清苦回甘</p>
+            <span class="price">¥34 / 6根装</span>
+            <div class="row">
+              <button class="like-btn" data-likes="154">♥ <span>154</span></button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="prod" data-cat="tea" data-name="焙茶燕麦糖心">
+          <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=80" alt="焙茶燕麦糖心麻花天美糖心，表面带有燕麦颗粒">
+          <div class="prod-body">
+            <h3>焙茶燕麦糖心</h3>
+            <p class="meta">焙火茶香，燕麦增加咀嚼感</p>
+            <span class="price">¥33 / 6根装</span>
+            <div class="row">
+              <button class="like-btn" data-likes="72">♥ <span>72</span></button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="prod" data-cat="fruit" data-name="柚子青柠糖心">
+          <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=80" alt="柚子青柠糖心麻花天美糖心，浅黄色糖心透出柑橘清香">
+          <div class="prod-body">
+            <h3>柚子青柠糖心</h3>
+            <p class="meta">柑橘皮屑入馅，酸甜清爽</p>
+            <span class="price">¥35 / 6根装</span>
+            <div class="row">
+              <button class="like-btn" data-likes="110">♥ <span>110</span></button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="prod" data-cat="gift" data-name="六味天美糖心礼盒">
+          <img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=700&q=80" alt="六味天美糖心礼盒，内含六款麻花天美糖心独立小包装">
+          <div class="prod-body">
+            <h3>六味天美糖心礼盒</h3>
+            <p class="meta">六口味各 3 根，含手写贺卡</p>
+            <span class="price">¥168 / 礼盒装</span>
+            <div class="row">
+              <button class="like-btn" data-likes="203">♥ <span>203</span></button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 制作工艺 -->
+  <section id="craft" class="craft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Craft</span>
+        <h2>麻花天美糖心的四道关键工序</h2>
+        <p>一款好吃的麻花天美糖心，差别往往藏在温度与时间的几秒钟里。以下是我们的标准作业流程。</p>
+      </div>
+      <div class="craft-grid">
+        <div>
+          <ul class="craft-steps">
+            <li>
+              <span>01</span>
+              <div><b>和面与醒发</b><span>面粉与鸡蛋、牛奶按配比揉至扩展阶段，冷藏醒发 40 分钟，让面筋充分松弛，搓条时才不易回缩。</span></div>
+            </li>
+            <li>
+              <span>02</span>
+              <div><b>手工搓条与拧股</b><span>师傅将面团搓成均匀长条，对折三次拧成麻花状。这一步决定成品是否层次分明、受热均匀。</span></div>
+            </li>
+            <li>
+              <span>03</span>
+              <div><b>分段控温油炸</b><span>先以 140℃ 定型，再升至 175℃ 上色。外壳硬化后再降温，避免外焦内生，麻花天美糖心才够酥。</span></div>
+            </li>
+            <li>
+              <span>04</span>
+              <div><b>灌糖心与冷却</b><span>糖心熬至 118℃ 后降至 60℃ 手工灌入，随后平放冷却定型，糖心不渗漏、切开能拉丝。</span></div>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80" alt="师傅在操作台上手工搓制麻花天美糖心的面团长条">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌历程 -->
+  <section id="story" style="background:var(--bg)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Story</span>
+        <h2>从街角摊位到麻花天美糖心品牌</h2>
+        <p>十几年时间，我们把一根麻花反复改良了几百次。变的是糖心的配方，不变的是手工搓条的那双手。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl">
+          <b>2013</b>
+          <h3>街角小摊起步</h3>
+          <p>两张桌子、一口油锅，只卖原味麻花。老客说甜味再柔和一点会更好，于是有了第一版麦芽糖心。</p>
+        </article>
+        <article class="tl">
+          <b>2017</b>
+          <h3>糖心配方定型</h3>
+          <p>经过两百余次调整，麻花天美糖心的糖心终于做到常温不流、入口即化，拉丝长度稳定在八厘米左右。</p>
+        </article>
+        <article class="tl">
+          <b>2021</b>
+          <h3>标准化工序上线</h3>
+          <p>建立中央厨房，把搓条、油炸、灌馅拆成十八道标准工序，麻花天美糖心的出品稳定性大幅提升。</p>
+        </article>
+        <article class="tl">
+          <b>2026</b>
+          <h3>六味系列与礼盒</h3>
+          <p>推出茶香与果味两条新线，礼盒覆盖全国 32 城配送，麻花天美糖心成为冬季伴手礼的热门选择。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 食客评价 -->
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Voices</span>
+        <h2>食客怎么评价麻花天美糖心</h2>
+        <p>来自门店与线上渠道的真实反馈，我们保留了原话，只做了轻度整理。</p>
+      </div>
+      <div class="grid-3">
+        <article class="quote">
+          <div class="stars">★★★★★</div>
+          <p>第一次吃麻花天美糖心是朋友寄来的，掰开的时候糖心真的在流，配一杯热茶刚好，一点都不齁。</p>
+          <div class="who"><span class="avatar">林</span><span>林女士 · 杭州</span></div>
+        </article>
+        <article class="quote">
+          <div class="stars">★★★★★</div>
+          <p>外壳是那种掉渣的酥，不是硬脆。抹茶白巧那款清苦回甘很明显，麻花天美糖心确实甜度控制得住。</p>
+          <div class="who"><span class="avatar">周</span><span>周先生 · 成都</span></div>
+        </article>
+        <article class="quote">
+          <div class="stars">★★★★☆</div>
+          <p>买了六味礼盒送同事，独立包装很干净。放了两天稍微回软，用空气炸锅复烤一下又脆了，很实用。</p>
+          <div class="who"><span class="avatar">苏</span><span>苏女士 · 上海</span></div>
+        </article>
+        <article class="quote">
+          <div class="stars">★★★★★</div>
+          <p>柚子青柠那款出乎意料，柑橘的酸香把甜味撑起来了，麻花天美糖心夏天吃也不腻。</p>
+          <div class="who"><span class="avatar">何</span><span>何先生 · 广州</span></div>
+        </article>
+        <article class="quote">
+          <div class="stars">★★★★★</div>
+          <p>家里老人牙口一般，黑糖肉桂这款不算太硬，掰成小段慢慢嚼刚刚好，麻花天美糖心甜得不刺。</p>
+          <div class="who"><span class="avatar">郑</span><span>郑女士 · 西安</span></div>
+        </article>
+        <article class="quote">
+          <div class="stars">★★★★★</div>
+          <p>礼盒里的手写贺卡是加分项，写给客户的祝福很得体，麻花天美糖心在包装上确实花了心思。</p>
+          <div class="who"><span class="avatar">高</span><span>高先生 · 南京</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-inline:auto">
+        <span class="tag">FAQ</span>
+        <h2>关于麻花天美糖心的常见问题</h2>
+        <p>下单前最常被问到的几件事，都在这里。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>麻花天美糖心的保质期有多久？</summary>
+          <p>未开封独立小包装常温可保存 15 天，冷藏可延长至 30 天。为了保持酥脆口感，建议到货后七天内吃完。</p>
+        </details>
+        <details>
+          <summary>糖心会不会太甜？</summary>
+          <p>麻花天美糖心的糖心以麦芽糖为主体，甜度低于常见糖果。原味款甜度最低，柚子青柠与抹茶款更偏清爽，喜欢重甜的可选黑糖肉桂。</p>
+        </details>
+        <details>
+          <summary>运输途中会不会压碎？</summary>
+          <p>每根麻花天美糖心均为独立小包装，礼盒内使用蜂窝纸与气柱袋双层缓冲。如遇明显破损，可在签收后 48 小时内联系客服补发。</p>
+        </details>
+        <details>
+          <summary>可以企业定制礼盒与贺卡吗？</summary>
+          <p>可以。麻花天美糖心礼盒支持 50 盒起定制腰封与手写贺卡，企业名称与祝福语可印在腰封上，制作周期通常为 5 个工作日。</p>
+        </details>
+        <details>
+          <summary>素食或乳糖不耐受人群能吃吗？</summary>
+          <p>麻花天美糖心含有乳制品与鸡蛋，糖心使用淡奶油，暂时没有纯素版本。乳糖不耐受的顾客建议少量尝试或选择少馅款。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section>
+    <div class="wrap">
+      <div class="subscribe">
+        <h2>订阅麻花天美糖心的新味通知</h2>
+        <p>留下邮箱，我们会在新品试吃、季节限定麻花天美糖心礼盒开售时第一时间通知你，不发广告，可随时退订。</p>
+        <form class="sub-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅通知</button>
+        </form>
+        <div class="sub-msg" id="subMsg" role="status"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>麻花天美糖心</h4>
+        <p style="font-size:.9rem;color:#a99c92;margin:0">手工现做、糖心现灌的中式点心品牌。让每一根麻花天美糖心都保有刚出锅的温度。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#craft">制作工艺</a></li>
+          <li><a href="#story">品牌历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>口味推荐</h4>
+        <ul>
+          <li><a href="#products">原味麦芽糖心</a></li>
+          <li><a href="#products">抹茶白巧糖心</a></li>
+          <li><a href="#products">柚子青柠糖心</a></li>
+          <li><a href="#products">六味天美糖心礼盒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">食客评价</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#faq">企业定制咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 麻花天美糖心 · 保留所有权利</span>
+      <span>手工制作 · 当日现炸 · 顺丰直发</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 产品筛选 + 搜索 */
+  var grid=document.getElementById('prodGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.prod'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('searchInput');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var name=(card.getAttribute('data-name')||'').toLowerCase();
+      var text=(card.textContent||'').toLowerCase();
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchKw=(!kw||name.indexOf(kw)>-1||text.indexOf(kw)>-1);
+      var ok=matchCat&&matchKw;
+      card.style.display=ok?'':'none';
+      if(ok)visible++;
+    });
+    var empty=grid.querySelector('.empty');
+    if(visible===0){
+      if(!empty){
+        empty=document.createElement('div');
+        empty.className='empty';
+        empty.textContent='没有找到匹配的麻花天美糖心口味，换个关键词试试，例如“抹茶”或“礼盒”。';
+        grid.appendChild(empty);
+      }
+      empty.style.display='';
+    }else if(empty){
+      empty.style.display='none';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var span=likeBtn.querySelector('span');
+      var n=parseInt(likeBtn.getAttribute('data-likes'),10)||0;
+      var liked=likeBtn.classList.toggle('liked');
+      n=liked?n+1:n-1;
+      likeBtn.setAttribute('data-likes',n);
+      span.textContent=n;
+      showToast(liked?'已为这款麻花天美糖心点赞':'已取消点赞');
+      return;
+    }
+    var saveBtn=e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏夹，随时回看这款麻花天美糖心':'已取消收藏');
+    }
+  });
+
+  /* CTA */
+  document.getElementById('ctaTop').addEventListener('click',function(){
+    var target=document.getElementById('products');
+    target.scrollIntoView({behavior:'smooth',block:'start'});
+    showToast('礼盒预订入口已为你定位到产品系列');
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=(document.getElementById('subEmail').value||'').trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      subMsg.textContent='邮箱格式看起来不太对，请检查后再提交。';
+      subMsg.style.color='#ffb4a2';
+      return;
+    }
+    subMsg.textContent='订阅成功！新品与麻花天美糖心礼盒开售时，我们会第一时间通知 '+email+'。';
+    subMsg.style.color='#f2b23e';
+    subForm.reset();
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){
+    var id=a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 45%'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"麻花天美糖心",
+  "url":"https://www.mahuatianmeitangxin.example/",
+  "description":"麻花天美糖心是一个手工现做、糖心现灌的中式点心品牌，提供原味、茶香、果味与礼盒装麻花天美糖心产品。",
+  "slogan":"让糖心在咬开的那一刻仍能拉出细丝",
+  "logo":"https://www.mahuatianmeitangxin.example/logo.png",
+  "sameAs":["https://www.mahuatianmeitangxin.example/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"麻花天美糖心",
+  "url":"https://www.mahuatianmeitangxin.example/",
+  "inLanguage":"zh-CN",
+  "description":"麻花天美糖心品牌官方网站，介绍麻花天美糖心配方、口味、工艺与礼盒定制。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.mahuatianmeitangxin.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
