@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>718管子_高压油管_精密无缝钢管</title>
+<meta name="description" content="718管子专注高压油管与精密无缝钢管，提供718管材规格、耐压性能、应用领域与选型建议，现货快速交付，支持非标定制。">
+<meta name="keywords" content="718管子,高压油管,精密无缝钢管,718管材,合金管">
+<meta name="theme-color" content="#12395c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f4c75;
+  --brand-2:#15699f;
+  --brand-3:#2fa3c9;
+  --accent:#e8873a;
+  --ink:#17242f;
+  --ink-2:#41576a;
+  --line:#d8e2ea;
+  --bg:#f4f8fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(15,76,117,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .5em}
+h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+
+/* 顶部条 */
+.topbar{background:var(--brand);color:#dceaf4;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar span{opacity:.92}
+
+/* 导航 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.28rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-3));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700}
+.nav-links{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav-links a{position:relative;font-size:.95rem;color:var(--ink-2);padding:.2rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--accent);transition:width .25s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-links a:focus-visible{outline:2px solid var(--brand-3);outline-offset:4px;border-radius:4px}
+.burger{display:none;width:42px;height:42px;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;position:relative}
+.burger span,.burger span::before,.burger span::after{content:"";position:absolute;left:50%;width:20px;height:2px;background:var(--brand);transform:translateX(-50%);transition:.25s}
+.burger span{top:50%;margin-top:-1px}
+.burger span::before{top:-6px;left:0;transform:none}
+.burger span::after{top:6px;left:0;transform:none}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* 首屏 */
+.hero{position:relative;color:#eaf4fb;background:linear-gradient(115deg,rgba(15,76,117,.94),rgba(21,105,159,.88) 55%,rgba(47,163,201,.82)),url("https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1600&q=70") center/cover}
+.hero .wrap{padding:clamp(2.6rem,7vw,5rem) 0;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,5vw,3rem);margin-bottom:.6rem}
+.hero .lead{font-size:1.06rem;max-width:46ch;color:#d5e8f3}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.chip{font-size:.8rem;padding:.28rem .8rem;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);color:#eaf4fb}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.75rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px)}
+.hero-card img{border-radius:10px;object-fit:cover;aspect-ratio:16/10;width:100%}
+.hero-card p{margin:.8rem 0 0;font-size:.86rem;color:#cfe4f0}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head .eyebrow{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+.sec-head p{color:var(--ink-2)}
+
+/* 数据条 */
+.stats{background:var(--white);border-block:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2rem);color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* 产品网格 + 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filter-btn{font-size:.85rem;padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;transition:.2s}
+.filter-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.filter-btn.active,.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd6e6}
+.card-media{position:relative;background:#e9f1f7}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.04)}
+.badge{position:absolute;top:.7rem;left:.7rem;background:rgba(15,76,117,.9);color:#fff;font-size:.72rem;padding:.2rem .6rem;border-radius:6px}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.2rem;color:var(--brand)}
+.spec{font-size:.85rem;color:var(--ink-2);margin-bottom:.7rem}
+.card-body .desc{font-size:.88rem;color:#546b7d;flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:.9rem}
+.icon-btn{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;padding:.4rem .8rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;transition:.18s}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.icon-btn:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+.like.on{background:#fdeee2;border-color:#f0b183;color:#c25c12}
+.fav.on{background:#e7f2f9;border-color:var(--brand-3);color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 性能/工艺 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.point-list{list-style:none;padding:0;margin:1.2rem 0 0}
+.point-list li{display:flex;gap:.7rem;margin-bottom:.85rem;font-size:.94rem;color:var(--ink-2)}
+.point-list .dot{flex:0 0 8px;height:8px;margin-top:.65rem;border-radius:50%;background:var(--accent)}
+
+/* 应用场景 */
+.app-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.app{background:#fff;border-left:4px solid var(--brand-3);border-radius:10px;padding:1.2rem;transition:transform .2s,box-shadow .2s}
+.app:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.app h3{color:var(--brand);font-size:1.02rem}
+.app p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.qa button{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.qa button:focus-visible{outline:2px solid var(--brand-3);outline-offset:-2px}
+.qa .qi{flex:0 0 auto;color:var(--brand-2);transition:transform .25s;font-size:1.2rem;line-height:1}
+.qa[open] .qi,.qa.open .qi{transform:rotate(45deg)}
+.qa .aw{padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--ink-2);display:none}
+.qa.open .aw{display:block}
+
+/* 联系 / CTA */
+.contact{background:linear-gradient(120deg,#0f4c75,#15699f);color:#eaf4fb}
+.contact .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding:clamp(2rem,5vw,3.2rem) 0}
+.contact h2{color:#fff}
+.contact p{color:#cfe4f0}
+.form-box{background:rgba(255,255,255,.97);border-radius:var(--radius);padding:1.4rem;color:var(--ink)}
+.form-box label{font-size:.85rem;font-weight:600;display:block;margin-bottom:.3rem}
+.form-box input,.form-box select{width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:9px;font-size:.92rem;font-family:inherit;margin-bottom:.9rem;background:#fbfdff}
+.form-box input:focus,.form-box select:focus{outline:2px solid var(--brand-3);outline-offset:1px;border-color:var(--brand-3)}
+.form-box .btn-primary{width:100%;justify-content:center}
+.form-msg{font-size:.85rem;color:#1f7a4d;margin:.6rem 0 0;min-height:1.2em}
+
+/* 页脚 */
+footer.site{background:#0b2a40;color:#a9c4d6;padding:2.4rem 0 1.4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+footer.site li{margin-bottom:.45rem}
+footer.site a:hover{color:#fff;text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8ba9bd}
+
+/* 提示 Toast */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#12395c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 回到顶部 */
+.totop{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand);color:#fff}
+
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{max-width:520px}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .contact .wrap{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .topbar .wrap{justify-content:center;text-align:center}
+  .burger{display:block}
+  .nav-links{position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;gap:0;padding:.4rem 0;border-bottom:1px solid var(--line);box-shadow:0 12px 22px rgba(15,76,117,.12);display:none}
+  .nav-links.open{display:flex}
+  .nav-links li{border-top:1px solid #eef4f8}
+  .nav-links a{display:block;padding:.85rem 6vw;font-size:.96rem}
+  .nav-links a::after{display:none}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .logo{font-size:1.12rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>718管子 · 高压油管与精密无缝钢管生产供应</span>
+    <span>服务热线：400-016-7188 &nbsp;|&nbsp; 现货当日核价</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="718管子 首页">
+      <span class="logo-mark">718</span>
+      <span>718管子</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#products">718管材</a></li>
+        <li><a href="#performance">性能工艺</a></li>
+        <li><a href="#scenes">应用领域</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">获取报价</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div>
+      <h1 id="hero-title">718管子 · 高压油管与精密无缝钢管</h1>
+      <p class="lead">从原料炉批到成品探伤，718管子以稳定的壁厚公差和可靠的耐压表现，服务液压装备、船舶动力、能源管网与工程机械等领域。选型、试样、批量交付一站式完成。</p>
+      <div class="hero-tags">
+        <span class="chip">高压油管</span>
+        <span class="chip">精密无缝钢管</span>
+        <span class="chip">合金管材</span>
+        <span class="chip">非标定制</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#contact">获取718管子报价</a>
+        <a class="btn btn-ghost" href="#products">查看规格清单</a>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=70" alt="718管子成品高压油管整齐码放在车间料架上" loading="lazy">
+      <p>718管子车间实拍：成品油管经冷拔、退火与涡流探伤后入库。</p>
+    </figure>
+  </div>
+</section>
+
+<section class="stats" aria-label="718管子关键数据">
+  <div class="wrap">
+    <div class="stat"><b>72 小时</b><span>现货核价与发运</span></div>
+    <div class="stat"><b>±0.03 mm</b><span>常规壁厚公差</span></div>
+    <div class="stat"><b>1200 吨</b><span>常备库存规模</span></div>
+    <div class="stat"><b>30+ 项</b><span>出厂检验项目</span></div>
+  </div>
+</section>
+
+<section id="products" aria-labelledby="products-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Product Lineup</div>
+      <h2 id="products-title">718管子常供规格与选型</h2>
+      <p>718管子按用途划分为液压高压油管、精密无缝钢管、厚壁合金管与耐蚀不锈钢管四大类。可按需筛选品类，快速定位适合的牌号与尺寸。</p>
+    </div>
+
+    <div class="filters" id="filters" role="group" aria-label="718管子品类筛选">
+      <button class="filter-btn active" data-filter="all" aria-pressed="true">全部</button>
+      <button class="filter-btn" data-filter="oil" aria-pressed="false">高压油管</button>
+      <button class="filter-btn" data-filter="seamless" aria-pressed="false">精密无缝钢管</button>
+      <button class="filter-btn" data-filter="alloy" aria-pressed="false">厚壁合金管</button>
+      <button class="filter-btn" data-filter="steel" aria-pressed="false">耐蚀不锈钢管</button>
+    </div>
+
+    <div class="grid" id="productGrid">
+      <article class="card" data-cat="oil">
+        <div class="card-media">
+          <span class="badge">液压专用</span>
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="718管子高压油管盘卷成品，用于液压系统" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>液压高压油管</h3>
+          <p class="spec">外径 6–42 mm · 工作压力 ≤ 63 MPa</p>
+          <p class="desc">内壁经冷拔精整，耐脉冲疲劳，适配挖掘机、注塑机与液压站管路。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="128">👍 有帮助 <b>128</b></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="seamless">
+        <div class="card-media">
+          <span class="badge">高精度</span>
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=70" alt="718管子精密无缝钢管直线度检测场景" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>精密无缝钢管</h3>
+          <p class="spec">外径 8–76 mm · 壁厚 1–12 mm</p>
+          <p class="desc">718管子无缝管内孔光洁、同心度稳定，适合活塞杆套、导向套与精密轴件。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="96">👍 有帮助 <b>96</b></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="alloy">
+        <div class="card-media">
+          <span class="badge">耐高压</span>
+          <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=70" alt="718管子厚壁合金管坯料在轧制产线加工" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>厚壁合金管</h3>
+          <p class="spec">外径 32–219 mm · 壁厚 6–30 mm</p>
+          <p class="desc">用于热能装置与高压容器连接段，718管子合金管可按炉批提供材质报告。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="74">👍 有帮助 <b>74</b></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="steel">
+        <div class="card-media">
+          <span class="badge">耐腐蚀</span>
+          <img src="https://images.unsplash.com/photo-1615561767671-1c4f2a3a3d1a?auto=format&fit=crop&w=800&q=70" alt="718管子不锈钢管表面钝化处理后存放" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>耐蚀不锈钢管</h3>
+          <p class="spec">外径 10–114 mm · 304 / 316L</p>
+          <p class="desc">718管子耐蚀管适用于化工介质输送与海洋环境管路，表面可做酸洗钝化。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="61">👍 有帮助 <b>61</b></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="seamless">
+        <div class="card-media">
+          <span class="badge">现货</span>
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=70" alt="718管子仓库内精密无缝钢管现货批量堆放" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>冷拔精密管</h3>
+          <p class="spec">外径 12–60 mm · 定尺 3–6 m</p>
+          <p class="desc">718管子冷拔管尺寸一致性好，常备库存充足，适合小批量、多频次补货采购。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="83">👍 有帮助 <b>83</b></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="oil">
+        <div class="card-media">
+          <span class="badge">总成配套</span>
+          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=70" alt="718管子高压油管总成压接试验" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>油管总成压接件</h3>
+          <p class="spec">按图定制 · 含接头与护套</p>
+          <p class="desc">718管子提供从管材到总成的一体化加工，压接后逐件做水压与气密检测。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="57">👍 有帮助 <b>57</b></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <p class="empty" id="emptyTip" hidden>暂无该品类的718管子现货规格，可联系销售获取排产计划。</p>
+    </div>
+  </div>
+</section>
+
+<section id="performance" aria-labelledby="perf-title">
+  <div class="wrap split">
+    <figure style="margin:0">
+      <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=900&q=70" alt="718管子质检员对高压油管进行尺寸与壁厚复核" loading="lazy">
+    </figure>
+    <div>
+      <div class="eyebrow">Quality &amp; Process</div>
+      <h2 id="perf-title">718管子为什么更耐用</h2>
+      <p>718管子从坯料到成品建立完整的批次追溯链。每一炉钢都有对应的化学成分与力学性能记录，管材在冷拔、球化退火、精整与涡流探伤等环节逐道留档，确保交付的每一支管子都能回溯到具体生产批次。</p>
+      <ul class="point-list">
+        <li><span class="dot"></span><span><strong>壁厚均匀：</strong>718管子采用定径与多道次冷拔工艺，壁厚公差控制在 ±0.03 mm 内，减少装配时的异响与泄漏风险。</span></li>
+        <li><span class="dot"></span><span><strong>耐压稳定：</strong>高压油管经脉冲疲劳与静压测试，长期承压不易鼓包、开裂，适合高频动作工况。</span></li>
+        <li><span class="dot"></span><span><strong>内壁洁净：</strong>718管子出厂前脱脂清洗，残油与颗粒物受控，降低液压系统滤芯堵塞概率。</span></li>
+        <li><span class="dot"></span><span><strong>交付可控：</strong>常备规格 72 小时内响应，非标尺寸由工艺组排产并同步进度节点。</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="scenes" aria-labelledby="scene-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Applications</div>
+      <h2 id="scene-title">718管子的典型应用领域</h2>
+      <p>不同工况对管材的耐压、耐蚀与精度要求各不相同，718管子按行业形成对应的品控侧重。</p>
+    </div>
+    <div class="app-grid">
+      <div class="app">
+        <h3>工程机械液压</h3>
+        <p>挖掘机、装载机液压油路对718管子需求集中，重点考核耐脉冲疲劳与接头压接一致性。</p>
+      </div>
+      <div class="app">
+        <h3>船舶与海工</h3>
+        <p>海洋高盐雾环境下的管路更看重718管子耐蚀不锈钢管与表面钝化质量。</p>
+      </div>
+      <div class="app">
+        <h3>能源与热能</h3>
+        <p>厚壁合金管718管子用于高温高压连接段，需匹配炉批材质报告与探伤记录。</p>
+      </div>
+      <div class="app">
+        <h3>精密装备制造</h3>
+        <p>精密无缝钢管718管子用于导向套与活塞杆配套，关注同心度与内孔光洁度。</p>
+      </div>
+      <div class="app">
+        <h3>环保与化工</h3>
+        <p>耐蚀管718管子适配酸碱介质输送，酸洗钝化后可延长管壁使用寿命。</p>
+      </div>
+      <div class="app">
+        <h3>非标定制加工</h3>
+        <p>按图纸切割、倒角、车螺纹与压接，718管子工艺支持小批量快速试样。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">FAQ</div>
+      <h2 id="faq-title">718管子选型与采购常见问题</h2>
+      <p>点击问题展开，了解718管子在选型、检验与交付上的常见疑问。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="qa">
+        <button type="button" aria-expanded="false">718管子的壁厚公差能定制到更严吗？<span class="qi">+</span></button>
+        <div class="aw">可以。718管子常规公差为 ±0.03 mm，若装备对装配间隙要求更高，可在下单时注明严公差要求，工艺组会调整冷拔道次与定径量，并在出货报告中单独标注实测值。</div>
+      </div>
+      <div class="qa">
+        <button type="button" aria-expanded="false">高压油管与普通无缝钢管的区别在哪？<span class="qi">+</span></button>
+        <div class="aw">718管子的高压油管更强调内壁洁净度、耐脉冲疲劳与接头压接可靠性，通常经过脱脂、涡流探伤与逐件试压；普通精密无缝钢管则更多面向结构件与导向件，尺寸精度与直线度是主要关注点。</div>
+      </div>
+      <div class="qa">
+        <button type="button" aria-expanded="false">小批量可以试样或按图加工吗？<span class="qi">+</span></button>
+        <div class="aw">支持。718管子提供按图切割、倒角、车螺纹与总成压接服务，小批量试样一般 3–5 个工作日完成生产，图纸确认后可同步提供材质与关键尺寸记录。</div>
+      </div>
+      <div class="qa">
+        <button type="button" aria-expanded="false">718管子能否提供材质报告与检测记录？<span class="qi">+</span></button>
+        <div class="aw">每批718管子均可随货提供炉批号、化学成分、力学性能与探伤结果记录，客户可在验收时按批次核对，确保与采购合同一致。</div>
+      </div>
+      <div class="qa">
+        <button type="button" aria-expanded="false">现货发运周期一般多久？<span class="qi">+</span></button>
+        <div class="aw">718管子常备规格确认数量与尺寸后通常 72 小时内完成核价与装车；非常规规格由排产部门给出交期，并在生产节点上同步进度更新。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div>
+      <h2 id="contact-title">说出工况，718管子帮你对规格</h2>
+      <p>告知使用场景、压力等级与目标尺寸，我们会在一个工作日内给出718管子选型建议、参考单价与交期。需要总成加工时可直接上传图纸说明。</p>
+      <p><strong>服务热线：</strong>400-016-7188 &nbsp;·&nbsp; <strong>邮箱：</strong>sales@718pipe.example</p>
+      <p>地址：华东管材产业园 718 号交割仓，支持来厂验货与第三方检测陪同。</p>
+    </div>
+    <form class="form-box" id="quoteForm" novalidate>
+      <label for="f-name">联系人</label>
+      <input id="f-name" name="name" type="text" placeholder="您的称呼" required>
+      <label for="f-type">需求品类</label>
+      <select id="f-type" name="type">
+        <option value="高压油管">高压油管</option>
+        <option value="精密无缝钢管">精密无缝钢管</option>
+        <option value="厚壁合金管">厚壁合金管</option>
+        <option value="耐蚀不锈钢管">耐蚀不锈钢管</option>
+      </select>
+      <label for="f-size">规格与数量</label>
+      <input id="f-size" name="size" type="text" placeholder="如 Φ16×2.5，500 米" required>
+      <button class="btn btn-primary" type="submit">提交询价</button>
+      <p class="form-msg" id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>718管子</h4>
+        <p style="font-size:.88rem">专注高压油管与精密无缝钢管生产与供应，为液压、船舶、能源与装备制造提供稳定的718管子解决方案。</p>
+      </div>
+      <div>
+        <h4>产品导航</h4>
+        <ul>
+          <li><a href="#products">718管材规格</a></li>
+          <li><a href="#performance">性能与工艺</a></li>
+          <li><a href="#scenes">应用领域</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>客户支持</h4>
+        <ul>
+          <li><a href="#faq">718管子常见问题</a></li>
+          <li><a href="#contact">获取报价</a></li>
+          <li><a href="#contact">来厂验货</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>热线：400-016-7188</li>
+          <li>邮箱：sales@718pipe.example</li>
+          <li>华东管材产业园 718 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 718管子 · 高压油管与精密无缝钢管供应商</span>
+      <span>718管子 保留所有权利</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "718管子",
+      "description": "718管子专注高压油管与精密无缝钢管生产供应，提供718管材规格选型、非标定制与快速交付。",
+      "url": "https://www.718pipe.example",
+      "telephone": "+86-400-016-7188",
+      "email": "sales@718pipe.example",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "streetAddress": "华东管材产业园 718 号"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "718管子官网",
+      "url": "https://www.718pipe.example",
+      "inLanguage": "zh-CN"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'), timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 品类筛选
+  var filters=document.getElementById('filters');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  filters.addEventListener('click',function(e){
+    var btn=e.target.closest('.filter-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(filters.querySelectorAll('.filter-btn'),function(b){
+      b.classList.remove('active');
+      b.setAttribute('aria-pressed','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-pressed','true');
+    var f=btn.dataset.filter, shown=0;
+    cards.forEach(function(c){
+      var ok=(f==='all'||c.dataset.cat===f);
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyTip.hidden=shown>0;
+    showToast('已筛选：'+btn.textContent.trim());
+  });
+
+  // 点赞与收藏
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var b=like.querySelector('b');
+      var n=parseInt(b.textContent,10);
+      if(like.classList.toggle('on')){
+        b.textContent=n+1;
+        showToast('感谢反馈，已记录您的认可');
+      }else{
+        b.textContent=n;
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var fav=e.target.closest('.fav');
+    if(fav){
+      if(fav.classList.toggle('on')){
+        fav.textContent='★ 已收藏';
+        showToast('已加入收藏，可在询价时提醒销售优先安排');
+      }else{
+        fav.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('#faqList .qa button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var qa=btn.parentElement;
+      var open=qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show', window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 询价表单
+  var form=document.getElementById('quoteForm');
+  var msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=form.querySelector('#f-name').value.trim();
+    var size=form.querySelector('#f-size').value.trim();
+    var type=form.querySelector('#f-type').value;
+    if(!name||!size){
+      msg.style.color='#b23030';
+      msg.textContent='请填写联系人与规格数量后再提交。';
+      return;
+    }
+    msg.style.color='#1f7a4d';
+    msg.textContent='已收到您的'+type+'询价（'+size+'），销售将在1个工作日内联系'+name+'。';
+    form.reset();
+    showToast('718管子询价已提交');
+  });
+})();
+</script>
+</body>
+</html>
